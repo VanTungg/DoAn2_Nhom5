@@ -1,0 +1,28 @@
+# Secrets & Wi-Fi/Blynk credentials (keep private)
+firmware/aquaculture_esp32s3/secrets.h
+
+# Arduino IDE / arduino-cli build outputs
+build/
+*.bin
+*.elf
+*.map
+*.partitions.bin
+*.bootloader.bin
+
+# Python cache & generated reports
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Raw experimental logs (keep sample_experiment_data.csv tracked)
+tools/*_raw.csv
+*.log
+
+# OS / Editor / Office temporary artifacts
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+~$*.docx
+*.tmp
+*.bak
